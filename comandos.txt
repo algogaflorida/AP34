@@ -2,4 +2,7 @@ Ejercicio 1:
     grep -ic "quijote" el_quijote.txt
 Ejercicio 2:
     grep -icv "quijote" el_quijote.txt
+Ejercicio 3:
+    grep -icr "quijote" *
+Ejercicio 4:
     
