@@ -14,3 +14,7 @@ Ejercicio 7:
     head -c 4 el_quijote.txt
 Ejercicio 8:
     head -c 4000 el_quijote.txt 
+Ejercicio 9:
+    head -14 el_quijote.txt | tail -25 el_quijote.txt
+Ejercicio 10:
+    
