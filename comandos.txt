@@ -13,4 +13,4 @@ Ejercicio 6:
 Ejercicio 7:
     head -c 4 el_quijote.txt
 Ejercicio 8:
-    head -c 4000 el_quijote.txt
+    head -c 4000 el_quijote.txt 
