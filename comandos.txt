@@ -11,4 +11,4 @@ Ejercicio 5:
 Ejercicio 6:
     sed -i "s/panza/barriga/gI" el_quijote.txt
 Ejercicio 7:
-    
+    head -c 4 el_quijote.txt
