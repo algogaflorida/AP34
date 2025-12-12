@@ -17,4 +17,4 @@ Ejercicio 8:
 Ejercicio 9:
     head -14 el_quijote.txt | tail -25 el_quijote.txt
 Ejercicio 10:
-    
+    sort -r el_quijote.txt
