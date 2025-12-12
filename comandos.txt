@@ -1,0 +1,4 @@
+Ejercicio 1:
+    grep -ic "quijote" el_quijote.txt
+Ejercicio 2:
+    
