@@ -5,4 +5,5 @@ Ejercicio 2:
 Ejercicio 3:
     grep -icr "quijote" *
 Ejercicio 4:
-    
+    grep -icr "quijote" * | grep -v :0
+Ejercicio 5:
