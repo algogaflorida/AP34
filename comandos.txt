@@ -9,3 +9,6 @@ Ejercicio 4:
 Ejercicio 5:
     sed -i "s/panza/barriga/g" el_quijote.txt
 Ejercicio 6:
+    sed -i "s/panza/barriga/gI" el_quijote.txt
+Ejercicio 7:
+    
